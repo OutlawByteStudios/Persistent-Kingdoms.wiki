@@ -8,6 +8,7 @@ This branch contains a release candidate version of the module. This means, a wo
 ### Task branch
 A task branch represents one task from the taskboard/issueboard. If you start to work on a task, you will open a new branch with the following naming convention: **ta-TASK**
 Replace **TASK** with the task name. Only use lowercase, no special characters.
+**Post the pullrequest on the task/issue you were working on! Otherwise no code review.** 
 
 task->integration->master
 
